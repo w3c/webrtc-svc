@@ -159,7 +159,7 @@
            [=RTCPeerConnection/addTransceiver sendEncodings validation steps=]:
            <ol>
              <li>
-               If <var>sendEncodings</var> [=list/contains=] any encoding whose a {{RTCRtpEncodingParameters/codec}}
+               If <var>sendEncodings</var> [=list/contains=] any encoding whose {{RTCRtpEncodingParameters/codec}}
                value <var>codec</var> [=map/exists=] and where the same encoding's {{RTCRtpEncodingParameters/scalabilityMode}}
                value is not supported by <var>codec</var>, [= exception/throw =] an {{OperationError}}.
              </li>
